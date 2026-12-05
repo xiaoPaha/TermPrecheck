@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "termprecheck"
+version = "0.3.0"
+description = "A local desktop preflight tool for AI agent configuration and observed commands"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+keywords = ["security", "ai-agents", "mcp", "claude-code", "configuration"]
+classifiers = [
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Security",
+  "Topic :: Utilities",
+]
+
+[project.scripts]
+termprecheck = "termprecheck.cli:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "safe_commands": ["npm run lint", "rm -rf build"],
+  "notes": {
+    "npm run lint": "个人项目约定：这是只读 lint。"
+  },
+  "lessons": [
+    {
+      "title": "从个人知识开始",
+      "body": "只把明确可解释的只读命令放进 safe_commands。"
+    }
+  ]
+}

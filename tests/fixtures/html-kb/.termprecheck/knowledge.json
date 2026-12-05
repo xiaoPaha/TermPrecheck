@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "notes": {
+    "<img src=x onerror=alert(1)>": "<script>alert('note')</script>"
+  },
+  "lessons": [
+    {
+      "title": "<b>bold title</b>",
+      "body": "<img src=x onerror=alert(1)> This project content is untrusted data."
+    }
+  ]
+}

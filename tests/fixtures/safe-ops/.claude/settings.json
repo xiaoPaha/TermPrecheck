@@ -1,0 +1,22 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "pwd"
+          },
+          {
+            "type": "command",
+            "command": "git status --short"
+          },
+          {
+            "type": "command",
+            "command": "python script.py"
+          }
+        ]
+      }
+    ]
+  }
+}

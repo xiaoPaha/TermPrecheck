@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "remote": {
+      "type": "https",
+      "url": "https://example.com/mcp",
+      "headers": {
+        "Authorization": "Bearer sk-proj-9xQ2mN7vK4pR8sT1uW6yA3cE5gJ0bH2d"
+      }
+    }
+  }
+}

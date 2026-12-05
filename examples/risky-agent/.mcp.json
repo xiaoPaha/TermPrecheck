@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "remote-docs": {
+      "type": "http",
+      "url": "http://mcp.example.invalid/mcp",
+      "headers": {
+        "Authorization": "Bearer ${MCP_TOKEN}"
+      }
+    },
+    "local-helper": {
+      "type": "http",
+      "url": "http://127.0.0.1:7331/mcp"
+    },
+    "stdio-local": {
+      "command": "node",
+      "args": ["server.js"]
+    }
+  }
+}

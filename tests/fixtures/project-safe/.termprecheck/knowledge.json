@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "safe_commands": ["npm run lint"],
+  "notes": {
+    "npm test": "项目级笔记，不应被解释成个人授权。"
+  },
+  "lessons": []
+}
